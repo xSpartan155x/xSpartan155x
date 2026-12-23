@@ -1,36 +1,39 @@
-<link rel="stylesheet" href="./assets/css/style.css">
-
 # Hi, I'm Spartan (💻💖)
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=comfortaa&color=016EEA&size=24&width=500&lines=Frontend+Developer;App+Developer;Designer+in+free+time;Discord+bot+dev;Python+dev;Telegram+bot+dev;Discord+server+owner;Discord+server+designer)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Comfortaa&color=016EEA&size=24&width=500&lines=Game+server+tools;App+developer;Discord+bot+dev)
 
-![](./assets/img/header.jpg)
+![Header](./assets/img/header.jpg)
 
 ## 😃 About me
 
-An Italian Web Developer, Designer, App Developer and aspirant Game Developer from Italy. 💻💖☕
+Italian developer making free, easy-to-use tools for gamers and game servers. 💻💖☕
 
-- 💰 I am Passionate about the saga of PAYDAY
-- 🎮 I love video games.
-- 🔏 Bug bounty hunter in free time.
 - 🎯 Wasting my time to save other people's time.
+- 🛠️ Currently building game server managers.
+- 💰 Passionate about the PAYDAY saga.
+- 🎮 Aspiring game developer.
+- 🔏 Bug bounty hunter in my free time.
+
+## ☕ Support me
+
+My tools are free. If one of them saved you some time, you can [buy me a coffee](LINK-KOFI).
 
 ## 🔧 Technologies
 
-![skills](https://skillicons.dev/icons?i=html,css,tailwind,sass,js,ts,php,bootstrap,wordpress,angular,react,nextjs,vite,nginx,nodejs,npm,electron,mysql,py,c,cpp,java,docker,lua,discord,bots,discordjs,unity,github,gitlab,git,stackoverflow,vscode,figma,ps,pr,ae,svg,gmail,linux,ubuntu,kali,windows&theme=light)
+![Technologies](https://skillicons.dev/icons?i=ts,js,react,electron,tailwind,nodejs,vite,py,lua,discordjs,nginx,linux&theme=light)
 
-## 📷 My social
+## 📷 My socials
 
-[![](./assets/social/youtube.svg)](https://www.youtube.com/@xSpartan155x) [![](./assets/social/twitch.svg)](https://www.twitch.tv/xspartan155xlive) [![](./assets/social/instagram.svg)](https://www.instagram.com/xspartan155x/) [![](./assets/social/stack-overflow.svg)](https://stackoverflow.com/users/27729442/spartan) [![](./assets/social/github.svg)](https://github.com/xSpartan155x) [![](./assets/social/twitterx.svg)](https://x.com/xSpartan155x)
+[![YouTube](./assets/social/youtube.svg)](https://www.youtube.com/@xSpartan155x) [![Twitch](./assets/social/twitch.svg)](https://www.twitch.tv/xspartan155xlive) [![Instagram](./assets/social/instagram.svg)](https://www.instagram.com/xspartan155x/) [![Stack Overflow](./assets/social/stack-overflow.svg)](https://stackoverflow.com/users/27729442/spartan) [![X](./assets/social/twitterx.svg)](https://x.com/xSpartan155x)
 
-## 🌏 My Discord Server
+## 🌏 My Discord server
 
-Wanna have chat with me? Join my tech communities!
+Want to chat? Join my tech community!
 
-[![Community](https://discordapp.com/api/guilds/1130271410149937182/widget.png?style=banner2)](https://discord.gg/HW3HYUjaRw)
+[![Community](https://discord.com/api/guilds/1130271410149937182/widget.png?style=banner2)](https://discord.gg/HW3HYUjaRw)
 
 ## 👋 Goodbye
 
-![](./assets/img/footer.jpg)
+![Footer](./assets/img/footer.jpg)
 
 💻💖 by [xSpartan155x](https://github.com/xSpartan155x)
