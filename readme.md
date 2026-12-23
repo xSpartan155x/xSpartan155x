@@ -16,7 +16,9 @@ Italian developer making free, easy-to-use tools for gamers and game servers. �
 
 ## ☕ Support me
 
-My tools are free. If one of them saved you some time, you can [buy me a coffee](LINK-KOFI).
+My tools are free. If one of them saved you some time, you can buy me a coffee!
+
+[![Support me on Ko-fi](https://img.shields.io/badge/Buy_me_a_coffee-016EEA?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/xspartan155x)
 
 ## 🔧 Technologies
 
