@@ -18,7 +18,15 @@ Italian developer making free, easy-to-use tools for gamers and game servers. �
 
 My tools are free. If one of them saved you some time, you can buy me a coffee!
 
-[![Support me on Ko-fi](https://img.shields.io/badge/Buy_me_a_coffee-016EEA?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/xspartan155x)
+[![Support me on Ko-fi](https://raw.githubusercontent.com/intergrav/devins-badges/v3/assets/cozy/donate/kofi-singular-alt_vector.svg)](https://ko-fi.com/xspartan155x)
+
+## 🌏 Join me
+
+Want to chat? Join my tech community on Discord, or find me on YouTube and Twitch!
+
+[![Discord](https://raw.githubusercontent.com/intergrav/devins-badges/v3/assets/cozy/social/discord-singular_vector.svg)](https://discord.gg/HW3HYUjaRw) [![YouTube](https://raw.githubusercontent.com/intergrav/devins-badges/v3/assets/cozy/social/youtube-singular_vector.svg)](https://www.youtube.com/@xSpartan155x) [![Twitch](https://raw.githubusercontent.com/intergrav/devins-badges/v3/assets/cozy/social/twitch-singular_vector.svg)](https://www.twitch.tv/xspartan155xlive)
+
+Also on: [![Instagram](./assets/social/instagram.svg)](https://www.instagram.com/xspartan155x/) [![Stack Overflow](./assets/social/stack-overflow.svg)](https://stackoverflow.com/users/27729442/spartan) [![X](./assets/social/twitterx.svg)](https://x.com/xSpartan155x)
 
 ## 🔧 Technologies
 
@@ -37,16 +45,6 @@ My tools are free. If one of them saved you some time, you can buy me a coffee!
 **Design and tools**
 
 ![Design and tools](https://skillicons.dev/icons?i=figma,ps,pr,ae,git,github,gitlab,vscode&theme=light)
-
-## 📷 My socials
-
-[![YouTube](./assets/social/youtube.svg)](https://www.youtube.com/@xSpartan155x) [![Twitch](./assets/social/twitch.svg)](https://www.twitch.tv/xspartan155xlive) [![Instagram](./assets/social/instagram.svg)](https://www.instagram.com/xspartan155x/) [![Stack Overflow](./assets/social/stack-overflow.svg)](https://stackoverflow.com/users/27729442/spartan) [![X](./assets/social/twitterx.svg)](https://x.com/xSpartan155x)
-
-## 🌏 My Discord server
-
-Want to chat? Join my tech community!
-
-[![Community](https://discord.com/api/guilds/1130271410149937182/widget.png?style=banner2)](https://discord.gg/HW3HYUjaRw)
 
 ## 👋 Goodbye
 
