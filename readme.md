@@ -20,7 +20,21 @@ My tools are free. If one of them saved you some time, you can [buy me a coffee]
 
 ## 🔧 Technologies
 
-![Technologies](https://skillicons.dev/icons?i=ts,js,react,electron,tailwind,nodejs,vite,py,lua,discordjs,nginx,linux&theme=light)
+**Web**
+
+![Web](https://skillicons.dev/icons?i=html,css,sass,tailwind,bootstrap,js,ts,react,nextjs,angular,vite,php,wordpress&theme=light)
+
+**Apps, bots and games**
+
+![Apps, bots and games](https://skillicons.dev/icons?i=electron,nodejs,py,java,c,cpp,lua,discordjs,unity&theme=light)
+
+**Servers and databases**
+
+![Servers and databases](https://skillicons.dev/icons?i=linux,ubuntu,kali,docker,nginx,mysql&theme=light)
+
+**Design and tools**
+
+![Design and tools](https://skillicons.dev/icons?i=figma,ps,pr,ae,git,github,gitlab,vscode&theme=light)
 
 ## 📷 My socials
 
