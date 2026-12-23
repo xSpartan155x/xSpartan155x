@@ -22,11 +22,11 @@ My tools are free. If one of them saved you some time, you can buy me a coffee!
 
 ## 🌏 Join me
 
-Want to chat? Join my tech community on Discord, or find me on YouTube and Twitch!
+Want to chat? Join my tech community on Discord, or find me here!
 
 [![Discord](https://raw.githubusercontent.com/intergrav/devins-badges/v3/assets/cozy/social/discord-singular_vector.svg)](https://discord.gg/HW3HYUjaRw) [![YouTube](https://raw.githubusercontent.com/intergrav/devins-badges/v3/assets/cozy/social/youtube-singular_vector.svg)](https://www.youtube.com/@xSpartan155x) [![Twitch](https://raw.githubusercontent.com/intergrav/devins-badges/v3/assets/cozy/social/twitch-singular_vector.svg)](https://www.twitch.tv/xspartan155xlive)
 
-Also on: [![Instagram](./assets/social/instagram.svg)](https://www.instagram.com/xspartan155x/) [![Stack Overflow](./assets/social/stack-overflow.svg)](https://stackoverflow.com/users/27729442/spartan) [![X](./assets/social/twitterx.svg)](https://x.com/xSpartan155x)
+[![Instagram](./assets/social/instagram-badge.svg)](https://www.instagram.com/xspartan155x/) [![Stack Overflow](./assets/social/stack-overflow-badge.svg)](https://stackoverflow.com/users/27729442/spartan) [![X](./assets/social/x-badge.svg)](https://x.com/xSpartan155x)
 
 ## 🔧 Technologies
 
